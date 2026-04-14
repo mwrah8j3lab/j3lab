@@ -1,0 +1,468 @@
+body {
+    margin: 0;
+    font-family: Tahoma;
+    direction: rtl;
+    background: #f5f5f5;
+    transition: 0.3s;
+}
+
+/* دارك مود */
+.dark {
+    background: #0f0f0f;
+    color: white;
+}
+
+.dark .card,
+.dark .profile,
+.dark .main-news {
+    background: #1e1e1e;
+}
+
+/* شريط عاجل متحرك */
+.breaking-bar {
+    background: #c0392b;
+    color: white;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.breaking-text {
+    display: inline-block;
+    padding: 10px;
+    animation: move 12s linear infinite;
+}
+
+@keyframes move {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+/* النافبار */
+.navbar {
+    background: linear-gradient(45deg, #e67e22, #d35400);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* روابط */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: yellow;
+}
+
+/* زر الدارك */
+.dark-btn {
+    background: black;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* البروفايل */
+.profile {
+    text-align: center;
+    background: white;
+    padding: 40px;
+}
+
+.profile img {
+    width: 140px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* الحاوية */
+.container {
+    padding: 30px;
+}
+
+/* شبكة */
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+/* خبر رئيسي */
+.main-news {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.main-news:hover {
+    transform: scale(1.02);
+}
+
+.main-news h2 {
+    color: #e67e22;
+}
+
+/* أخبار جانبية */
+.side-news {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.side-card {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+/* الأخبار تحت */
+.news-list {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #e67e22;
+}
+.main-news img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+/* صورة الخبر الرئيسي */
+.main-news img {
+    width: 100%;
+    height: 250px;        /* حجم ثابت */
+    object-fit: cover;    /* يقص الصورة بدون ما يخربها */
+    border-radius: 10px;
+}
+
+/* صور الأخبار */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* صورة الخبر الرئيسي */
+.main-news img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;   /* يخلي الصورة كاملة */
+    background: #000;      /* يعطي خلفية لو فيه فراغ */
+    border-radius: 10px;
+}
+
+/* صور الأخبار */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #000;
+    border-radius: 10px;
+}
+.main-news img {
+    max-width: 100%;
+    max-height: 250px;
+    display: block;
+    margin: auto;
+}
+/* قسم الفريق */
+.team {
+    padding: 30px;
+}
+
+.team h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* شبكة */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* كرت العضو */
+.member {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.member:hover {
+    transform: scale(1.05);
+}
+
+/* الصورة */
+.member img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* الاسم */
+.member h3 {
+    margin: 0;
+    font-size: 18px;
+}
+/* دارك مود للأعضاء */
+.dark .member {
+    background: #1e1e1e;
+}
+
+.dark .member h3 {
+    color: white;
+}
+.dark .member:hover {
+    background: #2c2c2c;
+}
+.video-card {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+  
+  /* أهم شيء */
+  aspect-ratio: 16 / 9;
+
+  /* شكل احترافي */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.video-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* غيّرها لـ contain لو ما تبي قص */
+  display: block;
+}
+video {
+  width: 100%;
+  height: auto !important;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.video-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: black;
+  overflow: hidden;
+}
+
+.video-wrapper video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* أو cover */
+}
+.banner {
+  width: 100%;
+  height: 300px; /* تقدر تزودها */
+  
+  background-image: url("your-image.jpg");
+  background-size: cover; /* أهم شيء 🔥 */
+  background-position: center; /* يركز بالنص */
+  background-repeat: no-repeat;
+
+  border-radius: 12px;
+}
+.banner {
+  height: 220px;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.banner {
+  height: 180px; /* بدل 300 */
+}
+/* تنسيق قسم أهم خبر اليوم */
+.news-image-container {
+    display: flex;
+    justify-content: center; /* يضع الصورة في المنتصف أفقياً */
+    align-items: center;     /* يضع الصورة في المنتصف عمودياً */
+    padding: 20px;
+    width: 100%;
+}
+
+.news-main-img {
+    max-width: 60%;         /* يضمن ألا تكون الصورة عملاقة (60% من العرض) */
+    height: auto;           /* يحافظ على أبعاد الصورة الأصلية */
+    border-radius: 15px;    /* حواف دائرية لتبدو ناعمة واحترافية */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* ظل خفيف يعطي عمق للصورة */
+    border: 3px solid #f3f3f3; /* إطار بسيط يفصلها عن الخلفية البيضاء */
+    transition: transform 0.3s ease; /* حركة بسيطة عند التأشير عليها */
+}
+
+.news-main-img:hover {
+    transform: scale(1.02); /* تكبير بسيط جداً عند مرور الماوس لزيادة التفاعل */
+}
+/* تنسيق قسم الصورة ليكون موزوناً */
+.news-container {
+    display: flex;
+    flex-direction: column; /* ترتيب العناصر عمودياً */
+    align-items: center;    /* توسيط الصورة أفقياً */
+    justify-content: center;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.news-main-img {
+    width: auto;            /* الحفاظ على العرض الأصلي */
+    max-width: 350px;       /* هذا الحجم مثالي للصور الشخصية أو الأخبار */
+    height: auto;           /* منع التمدد الطولي */
+    border-radius: 12px;    /* حواف ناعمة لتناسب تصميمك */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15); /* ظل بسيط لإبراز الصورة */
+    display: block;         /* التأكد من أنها عنصر مستقل */
+}
+/* حاوية الصورة */
+.main-news {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* الصورة */
+.main-news img {
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+/* 🔥 إجبار تعديل الصورة */
+.main-news img {
+    width: 100% !important;
+    max-height: 300px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+    margin: auto !important;
+    border-radius: 12px !important;
+    background: #111 !important;
+}
+/* بوكس الصورة */
+.image-box {
+    width: 100%;
+    max-width: 600px;   /* يمنعها تكبر */
+    height: 300px;
+    margin: 20px auto;
+    background: #111;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* الصورة نفسها */
+.image-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+.image-box {
+    width: 90%;
+    max-width: 900px;
+    height: 400px;
+    margin: 30px auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.image-box {
+    position: relative;
+    width: 90%;
+    max-width: 900px;
+    height: 400px;
+    margin: 30px auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.fixed-img {
+  width: 100%;
+  height: 300px; /* أو نفس ارتفاع البوكس عندك */
+  object-fit: cover;
+}
+.fixed-img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background: black;
+}
+/* 🔥 كود كاسح - يصلح الصورة غصب */
+img {
+    display: block !important;
+    margin: 30px auto !important;
+
+    width: auto !important;        /* لا تمديد */
+    height: auto !important;
+
+    max-width: 90% !important;     /* تكبير بدون تخريب */
+    max-height: none !important;
+
+    object-fit: unset !important;  /* يلغي cover/contain */
+    background: none !important;   /* يشيل السواد */
+
+    border-radius: 12px;
+}
+/* فقط صورة الخبر الرئيسي */
+.main-img {
+    display: block !important;
+    margin: 30px auto !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    max-width: 90% !important;
+    object-fit: unset !important;
+    background: none !important;
+
+    border-radius: 12px;
+}
+.profile img,
+.member img {
+    width: 100px !important;
+    height: 100px !important;
+    object-fit: cover !important;
+}
+.btn {
+    background: orange;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+}

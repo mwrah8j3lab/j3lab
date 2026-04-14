@@ -1,0 +1,36 @@
+<!-- 🔒 Content Security Policy (قوي جدًا) -->
+<meta http-equiv="Content-Security-Policy"
+content="default-src 'self';
+img-src 'self' https:;
+media-src 'self';
+script-src 'self';
+style-src 'self' 'unsafe-inline';
+frame-ancestors 'none';">
+
+<!-- 🔒 منع iframe -->
+<meta http-equiv="X-Frame-Options" content="DENY">
+
+<!-- 🔒 منع sniffing -->
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+
+<!-- 🔒 حماية referrer -->
+<meta name="referrer" content="no-referrer">
+
+<!-- 🔒 منع الكاش -->
+<meta http-equiv="Cache-Control" content="no-store">
+<script>
+/* منع كلك يمين */
+document.addEventListener("contextmenu", e => e.preventDefault());
+
+/* منع اختصارات */
+document.onkeydown = function(e) {
+    if (e.keyCode == 123) return false; // F12
+};
+
+/* كشف DevTools */
+setInterval(function() {
+    if (window.outerWidth - window.innerWidth > 100) {
+        document.body.innerHTML = "🚫 تم منع الوصول";
+    }
+}, 1000);
+</script>
